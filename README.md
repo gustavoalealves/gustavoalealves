@@ -41,7 +41,7 @@
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&labelColor=black&logo=python&logoColor=3776AB)
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&labelColor=black&logo=sqlite&logoColor=4479A1)
 ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&labelColor=black&logo=pandas&logoColor=8A7CF0)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&labelColor=black&logo=data:image/svg%2bxml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBmaWxsPSIjNERBQkNGIiBkPSJNMTEuOTk5IDBMMi40IDUuNnYxMi44TDEyIDI0bDkuNi01LjZWNS42TDExLjk5OSAweiIvPjwvc3ZnPg==)
+![NumPy](https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&labelColor=black)
 ![Excel](https://img.shields.io/badge/-Excel-217346?style=for-the-badge&labelColor=black&logo=microsoftexcel&logoColor=217346)
 
 ### Tools
