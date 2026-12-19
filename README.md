@@ -8,21 +8,7 @@
 
 ---
 
-## 🌐 Where to find me
 
-<p align="left">
-
-  <a href="https://www.linkedin.com/in/gustavo-alexandre-alves-52b64b344">
-    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&labelColor=black&logo=linkedin&logoColor=0A66C2" />
-  </a>
-
-  <a href="mailto:g.alexandre.alves.006@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-EA4335?style=for-the-badge&labelColor=black&logo=gmail&logoColor=EA4335" />
-  </a>
-
-</p>
-
----
 
 ## 🧠 What I'm focused on
 
@@ -62,7 +48,21 @@
     style="padding-right: 10px;" 
     src="https://github-readme-stats-xi-rouge.vercel.app/api?username=gustavoalealves&show_icons=true&commits_year=2026&hide=contribs&count_private=true&cache_seconds=21600&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=My%20GitHub%20Statistics"
   />
+## 🌐 Where to find me
 
+<p align="left">
+
+  <a href="https://www.linkedin.com/in/gustavo-alexandre-alves-52b64b344">
+    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&labelColor=black&logo=linkedin&logoColor=0A66C2" />
+  </a>
+
+  <a href="mailto:g.alexandre.alves.006@gmail.com">
+    <img src="https://img.shields.io/badge/-Gmail-EA4335?style=for-the-badge&labelColor=black&logo=gmail&logoColor=EA4335" />
+  </a>
+
+</p>
+
+---
   <img 
     align="left" 
     alt="Top Languages" 
