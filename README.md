@@ -7,7 +7,21 @@
 🚀 I build projects to practice the full data workflow: collecting, cleaning, transforming and analyzing data with Python and SQL.
 
 ---
+## 🌐 Where to find me
 
+<p align="left">
+
+  <a href="https://www.linkedin.com/in/gustavo-alexandre-alves-52b64b344">
+    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&labelColor=black&logo=linkedin&logoColor=0A66C2" />
+  </a>
+
+  <a href="mailto:g.alexandre.alves.006@gmail.com">
+    <img src="https://img.shields.io/badge/-Gmail-EA4335?style=for-the-badge&labelColor=black&logo=gmail&logoColor=EA4335" />
+  </a>
+
+</p>
+
+---
 
 
 ## 🧠 What I'm focused on
@@ -56,18 +70,4 @@
     src="https://github-readme-stats-xi-rouge.vercel.app/api/top-langs/?username=gustavoalealves&layout=compact&custom_title=Stack&langs_count=8&hide=c,c%2B%2B&count_private=true&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff" 
   />
 </p>
-## 🌐 Where to find me
 
-<p align="left">
-
-  <a href="https://www.linkedin.com/in/gustavo-alexandre-alves-52b64b344">
-    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&labelColor=black&logo=linkedin&logoColor=0A66C2" />
-  </a>
-
-  <a href="mailto:g.alexandre.alves.006@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-EA4335?style=for-the-badge&labelColor=black&logo=gmail&logoColor=EA4335" />
-  </a>
-
-</p>
-
----
