@@ -1,4 +1,4 @@
-# Hi, I'm Gustavo Alexandre Alves 👨🏽‍💻
+# Hi, I'm Gustavo Alexandre Alves 
 
 🎓 Computer Science and Science & Technology student at the Federal University of ABC (UFABC).
 
@@ -26,11 +26,11 @@
 
 ## 🧠 What I'm focused on
 
-* 📊 Data analysis and exploratory data analysis
-* 🧹 Data cleaning and transformation with Pandas and NumPy
-* 🗄️ Querying and organizing data with SQL
-* ⚙️ Data engineering fundamentals (ETL pipelines)
-* 🤖 Machine learning fundamentals
+*  Data analysis and exploratory data analysis
+*  Data cleaning and transformation with Pandas and NumPy
+*  Querying and organizing data with SQL
+*  Data engineering 
+*  Machine learning 
 
 ---
 
