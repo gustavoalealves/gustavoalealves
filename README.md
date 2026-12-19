@@ -1,16 +1,42 @@
-## 🧠 What I'm currently exploring
+# Hi, I'm Gustavo Alexandre Alves 👋
+
+🎓 Computer Science and Science & Technology student at the Federal University of ABC (UFABC).
+
+📊 Focused on **Data Science**, with interests in Machine Learning, Data Analytics and Data Engineering.
+
+🚀 Developing practical projects to explore how data can be processed, analyzed and transformed into useful insights through programming and computational methods.
+
+---
+
+## 🌐 Where to find me
+
+<p align="left">
+
+  <a href="https://www.linkedin.com/in/gustavo-alexandre-alves-52b64b344">
+    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&labelColor=black&logo=linkedin&logoColor=0A66C2" />
+  </a>
+
+  <a href="mailto:g.alexandre.alves.006@gmail.com">
+    <img src="https://img.shields.io/badge/-Gmail-EA4335?style=for-the-badge&labelColor=black&logo=gmail&logoColor=EA4335" />
+  </a>
+
+</p>
+
+---
+
+## 🧠 Areas of Interest & Study
 
 ### Data Science & Analytics
-* Data Exploration and Analysis
+* Exploratory Data Analysis
 * Data Processing and Transformation
-* Statistical Analysis and Data Visualization
-* Data-driven Insights
+* Statistical Analysis
+* Data Visualization and Interpretation
 
 ### Machine Learning & Artificial Intelligence
 * Machine Learning Algorithms and Models
-* Supervised and Unsupervised Learning
 * Predictive Modeling
-* Model Training, Evaluation and Optimization
+* Model Training and Evaluation
+* Data-driven Modeling Approaches
 
 ### Data Engineering
 * Data Pipelines and ETL Processes
@@ -30,12 +56,33 @@
 
 ### Data Science & Machine Learning
 
-Python Data Science Ecosystem
-
-### Databases & Data Processing
-
-Database Technologies · Data Processing Tools
+* Data Science Ecosystem
+* Machine Learning Frameworks
+* Data Analysis and Processing Libraries
 
 ### Development Tools
 
-Version Control · Development Environments · Notebooks
+* Version Control
+* Development Environments
+* Interactive Notebooks
+
+---
+
+## 📊 GitHub Stats
+
+<p>
+  <img 
+    align="left" 
+    alt="GitHub Stats" 
+    height="200" 
+    style="padding-right: 10px;" 
+    src="https://github-readme-stats-xi-rouge.vercel.app/api?username=gustavoalealves&show_icons=true&commits_year=2026&hide=contribs&count_private=true&cache_seconds=21600&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=My%20GitHub%20Statistics"
+  />
+
+  <img 
+    align="left" 
+    alt="Top Languages" 
+    height="200" 
+    src="https://github-readme-stats-xi-rouge.vercel.app/api/top-langs/?username=gustavoalealves&layout=compact&custom_title=Stack&langs_count=8&hide=c,c%2B%2B&count_private=true&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff" 
+  />
+</p>
