@@ -36,19 +36,11 @@
 
 ## 🛠️ Technologies & Tools
 
-### Data
+### Languages
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&labelColor=black&logo=python&logoColor=3776AB)
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&labelColor=black&logo=sqlite&logoColor=4479A1)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&labelColor=black&logo=pandas&logoColor=8A7CF0)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&labelColor=black&logo=numpy&logoColor=white)
-![Excel](https://img.shields.io/badge/-Excel-217346?style=for-the-badge&labelColor=black&logo=microsoftexcel&logoColor=217346)
 
-### Tools
-
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&labelColor=black&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/-GitHub-ffffff?style=for-the-badge&labelColor=black&logo=github&logoColor=ffffff)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=for-the-badge&labelColor=black&logo=visualstudiocode&logoColor=007ACC)
 
 ---
 
